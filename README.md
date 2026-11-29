@@ -39,7 +39,6 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <li>O5 · Silas the coach (v1.1) · 4/6</li>
 <li>O6 · Silas remembers and learns (v1.1) · 7/12</li>
 <li>O20 · The Workshop portal (v1.1) · 2/6</li>
-<li>O25 · A starter a friend can run (v1.1) · 0/7</li>
 <li>O15 · The Echo joins the hub (v1.1) · 6/7</li>
 </ul>
 <p><b>Later and parked</b></p>
@@ -84,7 +83,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O39 · Lights: routines, signals and the Red Light tab · 4/9</li>
 </ul>
-<p>390 of 416 v1 stories finished · 596 issues closed overall · 613 pull requests merged.</p>
+<p>390 of 416 v1 stories finished · 605 issues closed overall · 614 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
