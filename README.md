@@ -23,7 +23,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <li>O43 · An item on Telegram lands in the Amazon cart, with nobody at the PC · 9/9</li>
 <li>O22 · The desktop as a console · 71/73</li>
 <li>O40 · The desktop grows and the tiles fall · 7/7</li>
-<li>O41 · A calm console and Meal's days · 12/12</li>
+<li>O41 · A calm console and Meal's days · 12/13</li>
 <li>O27 · A prompt on the desktop · 17/18</li>
 <li>O42 · To-do, easier to organise · 5/5</li>
 <li>O19 · Red Light: a rule per bulb · 18/19</li>
@@ -83,7 +83,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O39 · Lights: routines, signals and the Red Light tab · 4/9</li>
 </ul>
-<p>390 of 416 v1 stories finished · 605 issues closed overall · 614 pull requests merged.</p>
+<p>390 of 417 v1 stories finished · 605 issues closed overall · 614 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
