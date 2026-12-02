@@ -36,6 +36,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <li>O29 · A conversation with Silas across every portal · 8/11</li>
 <li>O31 · An Amazon portal Silas can shop from · 25/25</li>
 <li>O36 · Deals beats a web search · 0/10</li>
+<li>O44 · Quit That counts doses · 11/11</li>
 <li>O5 · Silas the coach (v1.1) · 4/6</li>
 <li>O6 · Silas remembers and learns (v1.1) · 7/12</li>
 <li>O20 · The Workshop portal (v1.1) · 2/6</li>
@@ -83,7 +84,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O39 · Lights: routines, signals and the Red Light tab · 4/9</li>
 </ul>
-<p>394 of 419 v1 stories finished · 613 issues closed overall · 617 pull requests merged.</p>
+<p>405 of 430 v1 stories finished · 624 issues closed overall · 619 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
