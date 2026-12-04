@@ -15,32 +15,28 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 
 <p><b>Findings first</b></p>
 <ul>
-<li>The Proving Ground · Silas on the real model · 14/15</li>
+<li>The Proving Ground · Silas on the real model · 15/17</li>
 </ul>
 <p><b>Everyday</b></p>
 <ul>
-<li>O38 · A board for every repo in the GitHub portal · 8/8</li>
-<li>O43 · An item on Telegram lands in the Amazon cart, with nobody at the PC · 9/9</li>
-<li>O22 · The desktop as a console · 71/73</li>
-<li>O40 · The desktop grows and the tiles fall · 7/7</li>
-<li>O41 · A calm console and Meal's days · 15/15</li>
+<li>O22 · The desktop as a console · 71/72</li>
+<li>O46 · Presence: home or away, and the owner's Apple devices · 6/6</li>
+<li>O47 · Rules that ask a portal how things are now · 7/7</li>
 <li>O27 · A prompt on the desktop · 17/18</li>
-<li>O42 · To-do, easier to organise · 5/5</li>
 <li>O19 · Red Light: a rule per bulb · 18/19</li>
 <li>O28 · A shopping list at the cheapest store · 4/5</li>
-<li>O35 · Silas brain check-up and surgery · 13/14</li>
+<li>O35 · Silas brain check-up and surgery · 18/18</li>
 <li>O2 · A safe base · 16/17</li>
 </ul>
 <p><b>Advanced</b></p>
 <ul>
 <li>O29 · A conversation with Silas across every portal · 8/11</li>
-<li>O31 · An Amazon portal Silas can shop from · 25/25</li>
 <li>O36 · Deals beats a web search · 0/10</li>
-<li>O44 · Quit That counts doses · 11/11</li>
-<li>O45 · Find My: where the phone and the items are · 0/7</li>
-<li>O5 · Silas the coach (v1.1) · 4/6</li>
-<li>O6 · Silas remembers and learns (v1.1) · 7/12</li>
-<li>O20 · The Workshop portal (v1.1) · 2/6</li>
+<li>O45 · Find My: where the phone and the items are · 7/7</li>
+<li>O5 · Silas the coach (v1.1) · 5/6</li>
+<li>O39 · Lights: routines, signals and the Red Light tab · 4/9</li>
+<li>O6 · Silas remembers and learns (v1.1) · 9/13</li>
+<li>O20 · The Workshop portal (v1.1) · 2/4</li>
 <li>O15 · The Echo joins the hub (v1.1) · 6/7</li>
 </ul>
 <p><b>Later and parked</b></p>
@@ -53,6 +49,13 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 </ul>
 <p><b>Done</b></p>
 <ul>
+<li>O43 · An item on Telegram lands in the Amazon cart, with nobody at the PC · 9/9</li>
+<li>O31 · An Amazon portal Silas can shop from · 25/25</li>
+<li>O44 · Quit That counts doses · 11/11</li>
+<li>O42 · To-do, easier to organise · 5/5</li>
+<li>O41 · A calm console and Meal's days · 15/15</li>
+<li>O40 · The desktop grows and the tiles fall · 7/7</li>
+<li>O38 · A board for every repo in the GitHub portal · 8/8</li>
 <li>O37 · Alerts and nudges at any hour · 4/4</li>
 <li>O33 · People keeps a whole card for each person · 5/5</li>
 <li>O34 · Silas fills the Amazon Fresh cart · 7/7</li>
@@ -81,11 +84,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p><b>Not yet on the Roadmap</b></p>
-<ul>
-<li>O39 · Lights: routines, signals and the Red Light tab · 4/9</li>
-</ul>
-<p>405 of 437 v1 stories finished · 625 issues closed overall · 621 pull requests merged.</p>
+<p>430 of 453 v1 stories finished · 672 issues closed overall · 639 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
