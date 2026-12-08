@@ -31,7 +31,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <p><b>Advanced</b></p>
 <ul>
 <li>O29 · A conversation with Silas across every portal · 8/11</li>
-<li>O36 · Deals beats a web search · 10/10</li>
+<li>O36 · Deals beats a web search · 11/11</li>
 <li>O45 · Find My: where the phone and the items are · 7/7</li>
 <li>O5 · Silas the coach (v1.1) · 5/6</li>
 <li>O39 · Lights: routines, signals and the Red Light tab · 4/9</li>
@@ -84,7 +84,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>440 of 453 v1 stories finished · 682 issues closed overall · 640 pull requests merged.</p>
+<p>441 of 454 v1 stories finished · 683 issues closed overall · 644 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
