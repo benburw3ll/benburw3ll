@@ -41,7 +41,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 </ul>
 <p><b>Later and parked</b></p>
 <ul>
-<li>O7 · Mac and every screen (later) · 1/14</li>
+<li>O7 · Mac and every screen (later) · 4/14</li>
 <li>O8 · Artistic themes (later) · 6/15</li>
 <li>O9 · Always-on Telegram (later) · 0/6</li>
 <li>O10 · Money in the hub (later) · 0/2</li>
@@ -84,7 +84,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>451 of 458 v1 stories finished · 714 issues closed overall · 651 pull requests merged.</p>
+<p>451 of 458 v1 stories finished · 717 issues closed overall · 654 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
