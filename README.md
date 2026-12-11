@@ -20,7 +20,6 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <p><b>Everyday</b></p>
 <ul>
 <li>O22 · The desktop as a console · 71/72</li>
-<li>O46 · Presence: home or away, and the owner's Apple devices · 6/6</li>
 <li>O47 · Rules that ask a portal how things are now · 7/7</li>
 <li>O27 · A prompt on the desktop · 17/18</li>
 <li>O19 · Red Light: a rule per bulb · 19/19</li>
@@ -30,9 +29,8 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 </ul>
 <p><b>Advanced</b></p>
 <ul>
-<li>O29 · A conversation with Silas across every portal · 8/11</li>
+<li>O29 · A conversation with Silas across every portal · 9/11</li>
 <li>O36 · Deals beats a web search · 15/15</li>
-<li>O45 · Find My: where the phone and the items are · 7/7</li>
 <li>O5 · Silas the coach (v1.1) · 5/6</li>
 <li>O39 · Lights: routines, signals and the Red Light tab · 9/9</li>
 <li>O6 · Silas remembers and learns (v1.1) · 9/13</li>
@@ -49,6 +47,8 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 </ul>
 <p><b>Done</b></p>
 <ul>
+<li>O45 · Find My: where the phone and the items are · 7/7</li>
+<li>O46 · Presence: home or away, and the owner's Apple devices · 6/6</li>
 <li>O43 · An item on Telegram lands in the Amazon cart, with nobody at the PC · 9/9</li>
 <li>O31 · An Amazon portal Silas can shop from · 25/25</li>
 <li>O44 · Quit That counts doses · 11/11</li>
@@ -84,7 +84,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>451 of 458 v1 stories finished · 717 issues closed overall · 654 pull requests merged.</p>
+<p>452 of 458 v1 stories finished · 723 issues closed overall · 665 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
