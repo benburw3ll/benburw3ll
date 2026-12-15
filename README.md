@@ -21,6 +21,8 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O22 · The desktop as a console · 71/72</li>
 <li>O47 · Rules that ask a portal how things are now · 7/7</li>
+<li>O48 · Daily to-do · 6/6</li>
+<li>O49 · Silas notices · 7/7</li>
 <li>O27 · A prompt on the desktop · 17/18</li>
 <li>O19 · Red Light: a rule per bulb · 19/19</li>
 <li>O28 · A shopping list at the cheapest store · 4/5</li>
@@ -31,9 +33,9 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O29 · A conversation with Silas across every portal · 9/11</li>
 <li>O36 · Deals beats a web search · 15/15</li>
-<li>O5 · Silas the coach (v1.1) · 5/6</li>
+<li>O5 · Silas the coach (v1.1) · 5/5</li>
 <li>O39 · Lights: routines, signals and the Red Light tab · 9/9</li>
-<li>O6 · Silas remembers and learns (v1.1) · 9/13</li>
+<li>O6 · Silas remembers and learns (v1.1) · 9/10</li>
 <li>O20 · The Workshop portal (v1.1) · 2/4</li>
 <li>O15 · The Echo joins the hub (v1.1) · 6/7</li>
 </ul>
@@ -84,7 +86,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>452 of 458 v1 stories finished · 723 issues closed overall · 665 pull requests merged.</p>
+<p>465 of 471 v1 stories finished · 737 issues closed overall · 669 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
