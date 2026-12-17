@@ -23,6 +23,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <li>O47 · Rules that ask a portal how things are now · 7/7</li>
 <li>O48 · Daily to-do · 6/6</li>
 <li>O49 · Silas notices · 7/7</li>
+<li>O50 · Sleeker and leaner · 11/11</li>
 <li>O27 · A prompt on the desktop · 17/18</li>
 <li>O19 · Red Light: a rule per bulb · 19/19</li>
 <li>O28 · A shopping list at the cheapest store · 4/5</li>
@@ -86,7 +87,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>465 of 471 v1 stories finished · 737 issues closed overall · 671 pull requests merged.</p>
+<p>476 of 482 v1 stories finished · 750 issues closed overall · 675 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
