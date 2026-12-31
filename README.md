@@ -88,7 +88,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>480 of 486 v1 stories finished · 757 issues closed overall · 679 pull requests merged.</p>
+<p>480 of 486 v1 stories finished · 757 issues closed overall · 680 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
