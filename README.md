@@ -24,6 +24,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <li>O48 · Daily to-do · 6/6</li>
 <li>O49 · Silas notices · 7/7</li>
 <li>O50 · Sleeker and leaner · 11/11</li>
+<li>O51 · A Mac connects in a minute · 4/4</li>
 <li>O27 · A prompt on the desktop · 17/18</li>
 <li>O19 · Red Light: a rule per bulb · 19/19</li>
 <li>O28 · A shopping list at the cheapest store · 4/5</li>
@@ -42,7 +43,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 </ul>
 <p><b>Later and parked</b></p>
 <ul>
-<li>O7 · Mac and every screen (later) · 4/14</li>
+<li>O7 · Mac and every screen (later) · 4/13</li>
 <li>O8 · Artistic themes (later) · 6/15</li>
 <li>O9 · Always-on Telegram (later) · 0/6</li>
 <li>O10 · Money in the hub (later) · 0/2</li>
@@ -87,7 +88,7 @@ I built **Silas Portals** so he can help across my life. Portals let him connect
 <ul>
 <li>O16 · The desktop as a board · 3/3</li>
 </ul>
-<p>476 of 482 v1 stories finished · 750 issues closed overall · 676 pull requests merged.</p>
+<p>480 of 486 v1 stories finished · 757 issues closed overall · 679 pull requests merged.</p>
 </details>
 <!-- outcomes:end -->
 
